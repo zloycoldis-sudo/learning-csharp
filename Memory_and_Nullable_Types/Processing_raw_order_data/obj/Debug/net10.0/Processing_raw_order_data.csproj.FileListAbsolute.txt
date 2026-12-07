@@ -1,0 +1,15 @@
+C:\Programming\C# projects\CSharp_Learning\Memory_and_Nullable_Types\Processing_raw_order_data\bin\Debug\net10.0\Processing_raw_order_data.exe
+C:\Programming\C# projects\CSharp_Learning\Memory_and_Nullable_Types\Processing_raw_order_data\bin\Debug\net10.0\Processing_raw_order_data.deps.json
+C:\Programming\C# projects\CSharp_Learning\Memory_and_Nullable_Types\Processing_raw_order_data\bin\Debug\net10.0\Processing_raw_order_data.runtimeconfig.json
+C:\Programming\C# projects\CSharp_Learning\Memory_and_Nullable_Types\Processing_raw_order_data\bin\Debug\net10.0\Processing_raw_order_data.dll
+C:\Programming\C# projects\CSharp_Learning\Memory_and_Nullable_Types\Processing_raw_order_data\bin\Debug\net10.0\Processing_raw_order_data.pdb
+C:\Programming\C# projects\CSharp_Learning\Memory_and_Nullable_Types\Processing_raw_order_data\obj\Debug\net10.0\Processing_raw_order_data.GeneratedMSBuildEditorConfig.editorconfig
+C:\Programming\C# projects\CSharp_Learning\Memory_and_Nullable_Types\Processing_raw_order_data\obj\Debug\net10.0\Processing_raw_order_data.AssemblyInfoInputs.cache
+C:\Programming\C# projects\CSharp_Learning\Memory_and_Nullable_Types\Processing_raw_order_data\obj\Debug\net10.0\Processing_raw_order_data.AssemblyInfo.cs
+C:\Programming\C# projects\CSharp_Learning\Memory_and_Nullable_Types\Processing_raw_order_data\obj\Debug\net10.0\Processing_raw_order_data.csproj.CoreCompileInputs.cache
+C:\Programming\C# projects\CSharp_Learning\Memory_and_Nullable_Types\Processing_raw_order_data\obj\Debug\net10.0\Processing_raw_order_data.sourcelink.json
+C:\Programming\C# projects\CSharp_Learning\Memory_and_Nullable_Types\Processing_raw_order_data\obj\Debug\net10.0\Processing_raw_order_data.dll
+C:\Programming\C# projects\CSharp_Learning\Memory_and_Nullable_Types\Processing_raw_order_data\obj\Debug\net10.0\refint\Processing_raw_order_data.dll
+C:\Programming\C# projects\CSharp_Learning\Memory_and_Nullable_Types\Processing_raw_order_data\obj\Debug\net10.0\Processing_raw_order_data.pdb
+C:\Programming\C# projects\CSharp_Learning\Memory_and_Nullable_Types\Processing_raw_order_data\obj\Debug\net10.0\Processing_raw_order_data.genruntimeconfig.cache
+C:\Programming\C# projects\CSharp_Learning\Memory_and_Nullable_Types\Processing_raw_order_data\obj\Debug\net10.0\ref\Processing_raw_order_data.dll

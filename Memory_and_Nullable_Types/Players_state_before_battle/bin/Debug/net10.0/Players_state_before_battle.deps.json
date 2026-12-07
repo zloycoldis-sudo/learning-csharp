@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Players_state_before_battle/1.0.0": {
+        "runtime": {
+          "Players_state_before_battle.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Players_state_before_battle/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

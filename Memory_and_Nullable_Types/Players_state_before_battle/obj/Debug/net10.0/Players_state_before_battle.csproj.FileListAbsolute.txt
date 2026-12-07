@@ -1,0 +1,15 @@
+C:\Programming\C# projects\CSharp_Learning\Memory_and_Nullable_Types\Players_state_before_battle\bin\Debug\net10.0\Players_state_before_battle.exe
+C:\Programming\C# projects\CSharp_Learning\Memory_and_Nullable_Types\Players_state_before_battle\bin\Debug\net10.0\Players_state_before_battle.deps.json
+C:\Programming\C# projects\CSharp_Learning\Memory_and_Nullable_Types\Players_state_before_battle\bin\Debug\net10.0\Players_state_before_battle.runtimeconfig.json
+C:\Programming\C# projects\CSharp_Learning\Memory_and_Nullable_Types\Players_state_before_battle\bin\Debug\net10.0\Players_state_before_battle.dll
+C:\Programming\C# projects\CSharp_Learning\Memory_and_Nullable_Types\Players_state_before_battle\bin\Debug\net10.0\Players_state_before_battle.pdb
+C:\Programming\C# projects\CSharp_Learning\Memory_and_Nullable_Types\Players_state_before_battle\obj\Debug\net10.0\Players_state_before_battle.GeneratedMSBuildEditorConfig.editorconfig
+C:\Programming\C# projects\CSharp_Learning\Memory_and_Nullable_Types\Players_state_before_battle\obj\Debug\net10.0\Players_state_before_battle.AssemblyInfoInputs.cache
+C:\Programming\C# projects\CSharp_Learning\Memory_and_Nullable_Types\Players_state_before_battle\obj\Debug\net10.0\Players_state_before_battle.AssemblyInfo.cs
+C:\Programming\C# projects\CSharp_Learning\Memory_and_Nullable_Types\Players_state_before_battle\obj\Debug\net10.0\Players_state_before_battle.csproj.CoreCompileInputs.cache
+C:\Programming\C# projects\CSharp_Learning\Memory_and_Nullable_Types\Players_state_before_battle\obj\Debug\net10.0\Players_state_before_battle.sourcelink.json
+C:\Programming\C# projects\CSharp_Learning\Memory_and_Nullable_Types\Players_state_before_battle\obj\Debug\net10.0\Players_state_before_battle.dll
+C:\Programming\C# projects\CSharp_Learning\Memory_and_Nullable_Types\Players_state_before_battle\obj\Debug\net10.0\refint\Players_state_before_battle.dll
+C:\Programming\C# projects\CSharp_Learning\Memory_and_Nullable_Types\Players_state_before_battle\obj\Debug\net10.0\Players_state_before_battle.pdb
+C:\Programming\C# projects\CSharp_Learning\Memory_and_Nullable_Types\Players_state_before_battle\obj\Debug\net10.0\Players_state_before_battle.genruntimeconfig.cache
+C:\Programming\C# projects\CSharp_Learning\Memory_and_Nullable_Types\Players_state_before_battle\obj\Debug\net10.0\ref\Players_state_before_battle.dll

@@ -1,0 +1,15 @@
+C:\Programming\C# projects\CSharp_Learning\Lists\Working_with_a_list\bin\Debug\net10.0\Working_with_a_list.exe
+C:\Programming\C# projects\CSharp_Learning\Lists\Working_with_a_list\bin\Debug\net10.0\Working_with_a_list.deps.json
+C:\Programming\C# projects\CSharp_Learning\Lists\Working_with_a_list\bin\Debug\net10.0\Working_with_a_list.runtimeconfig.json
+C:\Programming\C# projects\CSharp_Learning\Lists\Working_with_a_list\bin\Debug\net10.0\Working_with_a_list.dll
+C:\Programming\C# projects\CSharp_Learning\Lists\Working_with_a_list\bin\Debug\net10.0\Working_with_a_list.pdb
+C:\Programming\C# projects\CSharp_Learning\Lists\Working_with_a_list\obj\Debug\net10.0\Working_with_a_list.GeneratedMSBuildEditorConfig.editorconfig
+C:\Programming\C# projects\CSharp_Learning\Lists\Working_with_a_list\obj\Debug\net10.0\Working_with_a_list.AssemblyInfoInputs.cache
+C:\Programming\C# projects\CSharp_Learning\Lists\Working_with_a_list\obj\Debug\net10.0\Working_with_a_list.AssemblyInfo.cs
+C:\Programming\C# projects\CSharp_Learning\Lists\Working_with_a_list\obj\Debug\net10.0\Working_with_a_list.csproj.CoreCompileInputs.cache
+C:\Programming\C# projects\CSharp_Learning\Lists\Working_with_a_list\obj\Debug\net10.0\Working_with_a_list.sourcelink.json
+C:\Programming\C# projects\CSharp_Learning\Lists\Working_with_a_list\obj\Debug\net10.0\Working_with_a_list.dll
+C:\Programming\C# projects\CSharp_Learning\Lists\Working_with_a_list\obj\Debug\net10.0\refint\Working_with_a_list.dll
+C:\Programming\C# projects\CSharp_Learning\Lists\Working_with_a_list\obj\Debug\net10.0\Working_with_a_list.pdb
+C:\Programming\C# projects\CSharp_Learning\Lists\Working_with_a_list\obj\Debug\net10.0\Working_with_a_list.genruntimeconfig.cache
+C:\Programming\C# projects\CSharp_Learning\Lists\Working_with_a_list\obj\Debug\net10.0\ref\Working_with_a_list.dll
